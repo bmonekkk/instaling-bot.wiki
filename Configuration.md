@@ -46,6 +46,7 @@ screenshots/              diagnostyczne zrzuty ekranu
 | `reminder.repeat_minutes` | powtarzanie co N minut, `0` = raz dziennie |
 | `background.run_in_tray` | zamykanie okna chowa aplikację do zasobnika |
 | `background.start_at_login` | uruchamianie przy logowaniu systemu |
+| `language` | język interfejsu desktopowego: `pl` lub `en`; przełącznik **PL/EN** jest na pasku menu |
 
 ## Humanizacja pisania
 
@@ -63,3 +64,7 @@ i [README → Humanizacja](https://github.com/bmonekkk/instaling-bot#-humanizacj
 Bot działa lokalnie. Nie wysyła danych logowania ani słówek na żaden serwer. Dane trafiają
 do plików w folderze aplikacji. Nie publikuj `Config.json` ani logów — usuń z nich dane
 osobowe przed wklejeniem do issue.
+
+Adres `sites.login` jest walidowany: musi wskazywać oficjalną stronę logowania `instaling.pl`
+po HTTPS. Dzięki temu zmodyfikowany `Config.json` nie może przekierować loginu i hasła na obcą
+stronę.
